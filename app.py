@@ -371,7 +371,7 @@ if st.button("Calculate 7 Types of Markedness & Academic Weight"):
     syn_max = round((mu_syn + sigma_syn) * 100, 1)
 
     with col_res_1:
-        st.metric("Predictive Academic Standard Index (PASI)", f"{pasi_score}%")
+        st.metric("PASI Index (Predictive-integral Academic Standard Index)", f"{pasi_score}%")
         color_box(f"Current Status: {status}")
         st.info(f"💡 **Actionable Feedback:** {recommendation}")
         
